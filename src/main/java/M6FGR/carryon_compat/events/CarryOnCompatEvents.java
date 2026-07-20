@@ -48,6 +48,5 @@ public class CarryOnCompatEvents {
 
     @EventBusSubscriber(modid = CarryOnCompat.MODID, bus = Bus.MOD)
     public static class ModEvents {
-
     }
 }
