@@ -51,15 +51,3 @@ public class CarryOnCompatEvents {
 
     }
 }
-// yo, was coding up there, my bad
-//whats up what you need me to do? //okok, i think if i "download" your "Carry On Compat..." file i can yeahj
-// well, not now still, i'm figuring out how to use the carried player, so i could make it play animations
-// altho, i think you can copy this somehow, this whole project
-
-//it says host only, so maybe you have to export it and let me add it on my end
-// yes you guessed it right, and for that, we're using Github, pretty sure you've heard it somewhere
-// basically: it holds projects in it's server, people can check the code raw, so they read it
-// and we're gonna do that quickly so prepare your github, while i upload this project to github
-// okay is your github m6fgr?
-// yes, let me send you my profile
-//okay sure
